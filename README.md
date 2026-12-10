@@ -10,9 +10,8 @@
 - Day 9: Open3D 点云曲率可视化（PCA从散点云到离散平均曲率场的完整管线 + Poisson 重建）
 - Day 12: 抛物面曲率的有限差分计算，收敛阶 ~2.0
 - Day 13: PINN 求解 Poisson 方程，与有限差分解对比
-- `src/`: 可复用的 Python 模块
 - `data/`: 数值解数据
-- `figures/`: 生成的图表
+
 
 ## 依赖
 见 `requirements.txt`。主要依赖：
