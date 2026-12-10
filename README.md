@@ -14,7 +14,7 @@
 
 
 ## 依赖
-见 `requirements.txt`。主要依赖：
+主要依赖：
 - Python 3.10+
 - NumPy, SciPy
 - Matplotlib
